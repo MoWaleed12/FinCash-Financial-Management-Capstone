@@ -1,0 +1,9 @@
+**/bin/
+**/obj/
+**/node_modules/
+**/.next/
+**/.vs/
+**/.vscode/
+**/appsettings.json
+Frontend/.env*
+!Frontend/.env.example
